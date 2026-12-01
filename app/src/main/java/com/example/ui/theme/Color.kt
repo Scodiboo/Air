@@ -2,23 +2,33 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Clean, high-contrast engineering dark & light palette (no gradients or decorative glow)
-val DarkBackground = Color(0xFF0E1116)
-val DarkSurface = Color(0xFF161B22)
-val DarkSurfaceVariant = Color(0xFF21262D)
-val DarkOutline = Color(0xFF30363D)
-val DarkOnSurface = Color(0xFFE6EDF3)
-val DarkOnSurfaceMuted = Color(0xFF8B949E)
+// Obsidian & Emerald engineering palette optimized for low-glare dark mode
+val ObsidianBg = Color(0xFF0B1117)
+val SlateSurface = Color(0xFF131B24)
+val SlateSurfaceElevated = Color(0xFF1A2430)
+val SlateOutline = Color(0xFF263342)
+val TextPrimary = Color(0xFFE9F0F6)
+val TextMuted = Color(0xFF8FA0B2)
 
-val LightBackground = Color(0xFFF6F8FA)
+val EmeraldPrimary = Color(0xFF10B981)
+val EmeraldContainer = Color(0xFF0D3B2E)
+val EmeraldOnContainer = Color(0xFF6EE7B7)
+
+val CyanSecondary = Color(0xFF06B6D4)
+val CyanContainer = Color(0xFF0B3540)
+val CyanOnContainer = Color(0xFF67E8F9)
+
+val AmberWarning = Color(0xFFF59E0B)
+val AmberContainer = Color(0xFF3F2B08)
+val AmberOnContainer = Color(0xFFFCD34D)
+
+val CoralDanger = Color(0xFFEF4444)
+val CoralContainer = Color(0xFF421417)
+val CoralOnContainer = Color(0xFFFCA5A5)
+
+val LightBg = Color(0xFFF4F7FA)
 val LightSurface = Color(0xFFFFFFFF)
-val LightSurfaceVariant = Color(0xFFEAEFF5)
-val LightOutline = Color(0xFFD0D7DE)
-val LightOnSurface = Color(0xFF1F2328)
-val LightOnSurfaceMuted = Color(0xFF57606A)
-
-val AccentTeal = Color(0xFF14B8A6)
-val AccentTealDark = Color(0xFF0D9488)
-val AccentAmber = Color(0xFFD97706)
-val AccentRed = Color(0xFFDC2626)
-val AccentGreen = Color(0xFF16A34A)
+val LightSurfaceVariant = Color(0xFFE7EEF5)
+val LightOutline = Color(0xFFCBD5E1)
+val LightTextPrimary = Color(0xFF0F172A)
+val LightTextMuted = Color(0xFF475569)

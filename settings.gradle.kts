@@ -19,5 +19,5 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "AirGestureControl"
+rootProject.name = "LiteBoost"
 include(":app")

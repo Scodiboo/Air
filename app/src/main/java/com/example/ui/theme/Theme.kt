@@ -1,6 +1,5 @@
 package com.example.ui.theme
 
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
@@ -8,44 +7,52 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 private val DarkColorScheme = darkColorScheme(
-    primary = AccentTeal,
-    onPrimary = Color(0xFF042F2E),
-    primaryContainer = Color(0xFF134E4A),
-    onPrimaryContainer = Color(0xFF99F6E4),
-    secondary = AccentAmber,
-    onSecondary = Color.White,
-    background = DarkBackground,
-    onBackground = DarkOnSurface,
-    surface = DarkSurface,
-    onSurface = DarkOnSurface,
-    surfaceVariant = DarkSurfaceVariant,
-    onSurfaceVariant = DarkOnSurfaceMuted,
-    outline = DarkOutline,
-    error = AccentRed,
-    onError = Color.White
+    primary = EmeraldPrimary,
+    onPrimary = Color(0xFF032318),
+    primaryContainer = EmeraldContainer,
+    onPrimaryContainer = EmeraldOnContainer,
+    secondary = CyanSecondary,
+    onSecondary = Color(0xFF032026),
+    secondaryContainer = CyanContainer,
+    onSecondaryContainer = CyanOnContainer,
+    tertiary = AmberWarning,
+    onTertiary = Color(0xFF2B1B02),
+    tertiaryContainer = AmberContainer,
+    onTertiaryContainer = AmberOnContainer,
+    background = ObsidianBg,
+    onBackground = TextPrimary,
+    surface = SlateSurface,
+    onSurface = TextPrimary,
+    surfaceVariant = SlateSurfaceElevated,
+    onSurfaceVariant = TextMuted,
+    outline = SlateOutline,
+    error = CoralDanger,
+    onError = Color.White,
+    errorContainer = CoralContainer,
+    onErrorContainer = CoralOnContainer
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = AccentTealDark,
+    primary = Color(0xFF059669),
     onPrimary = Color.White,
-    primaryContainer = Color(0xFFCCFBF1),
-    onPrimaryContainer = Color(0xFF134E4A),
-    secondary = AccentAmber,
+    primaryContainer = Color(0xFFD1FAE5),
+    onPrimaryContainer = Color(0xFF064E3B),
+    secondary = Color(0xFF0891B2),
     onSecondary = Color.White,
-    background = LightBackground,
-    onBackground = LightOnSurface,
+    background = LightBg,
+    onBackground = LightTextPrimary,
     surface = LightSurface,
-    onSurface = LightOnSurface,
+    onSurface = LightTextPrimary,
     surfaceVariant = LightSurfaceVariant,
-    onSurfaceVariant = LightOnSurfaceMuted,
+    onSurfaceVariant = LightTextMuted,
     outline = LightOutline,
-    error = AccentRed,
+    error = CoralDanger,
     onError = Color.White
 )
 
 @Composable
-fun AirGestureTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
+fun LiteBoostTheme(
+    darkTheme: Boolean = true,
     content: @Composable () -> Unit
 ) {
     MaterialTheme(

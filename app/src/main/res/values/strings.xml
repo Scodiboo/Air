@@ -1,40 +1,188 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AirGesture Control</string>
-    <string name="accessibility_service_label">AirGesture Touch Control</string>
-    <string name="accessibility_service_description">Executes hands-free taps, swipes, scrolling, Back, Home, and Recent Apps gestures using on-device hand tracking. Does not collect or transmit screen content.</string>
+    <string name="app_name">LiteBoost</string>
+    <string name="app_tagline">Honest non-root device telemetry &amp; cleanup</string>
 
-    <string name="notif_channel_name">Hand Tracking Service</string>
-    <string name="notif_channel_desc">Persistent notification keeping hands-free camera tracking active across other apps.</string>
-    <string name="notif_title_active">AirGesture Tracking Active</string>
-    <string name="notif_title_paused">AirGesture Tracking Paused</string>
-    <string name="notif_title_interrupted">Camera In Use by Another App</string>
-    <string name="notif_text_active">Tracking %1$s finger (%2$s). Service stays alive in background.</string>
-    <string name="notif_text_paused">Show an open palm to resume, or tap Resume below.</string>
-    <string name="notif_text_interrupted">Waiting for camera to become available again to resume automatically.</string>
-    <string name="notif_action_pause">Pause</string>
-    <string name="notif_action_resume">Resume</string>
-    <string name="notif_action_stop">Stop</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_cleaner">Cleaner</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_background">Bg Apps</string>
+    <string name="nav_tools">Tools</string>
 
-    <string name="btn_start_tracking">Start Tracking</string>
-    <string name="btn_stop_tracking">Stop Tracking</string>
-    <string name="btn_pause_tracking">Pause</string>
-    <string name="btn_resume_tracking">Resume</string>
-    <string name="btn_open_accessibility">Enable Accessibility</string>
-    <string name="btn_grant_camera">Grant Camera</string>
-    <string name="btn_grant_notifications">Allow Notifications</string>
+    <string name="dashboard_title">LiteBoost</string>
+    <string name="dashboard_scan_now">Scan Now</string>
+    <string name="dashboard_scanning">Scanning…</string>
+    <string name="dashboard_save_baseline">Save Baseline</string>
+    <string name="dashboard_health_score">Device Health Score</string>
+    <string name="dashboard_score_breakdown">Score Breakdown</string>
+    <string name="dashboard_honesty_title">What Android Allows</string>
 
-    <string name="section_camera_preview">Camera Preview</string>
-    <string name="section_tracking_status">Hand Tracking Status</string>
-    <string name="section_selected_finger">Selected Finger</string>
-    <string name="section_permissions">Permissions &amp; Accessibility</string>
-    <string name="section_gesture_settings">Gesture Settings</string>
-    <string name="section_pointer_calibration">Pointer Calibration</string>
-    <string name="section_volume_settings">Volume Control Settings</string>
-    <string name="section_performance_settings">Performance Settings</string>
-    <string name="section_limitations">Android System Limitations</string>
+    <string name="metric_ram_title">Memory (RAM)</string>
+    <string name="metric_storage_title">Internal Storage</string>
+    <string name="metric_battery_title">Battery &amp; Thermal</string>
+    <string name="metric_footprint_title">LiteBoost Footprint</string>
 
-    <string name="perm_camera_why">Required for on-device hand landmark detection. All frames stay on your device.</string>
-    <string name="perm_accessibility_why">Required to dispatch real taps, swipes, scrolling, Back, Home, and Recent Apps across apps.</string>
-    <string name="perm_notification_why">Required on Android 13+ to show the persistent service indicator so Android does not close tracking in the background.</string>
+    <string name="honesty_ram_note">Android keeps cached apps in RAM so reopening them stays fast. Without root, apps cannot force-clear system RAM—and doing so would hurt battery and speed.</string>
+    <string name="honesty_battery_note">Temperature comes directly from the device battery thermistor. No non-root app can directly cool your CPU; reducing background wakeups and heat sources helps naturally.</string>
+    <string name="honesty_storage_note">Measured via StatFs on internal /data storage. Keeping at least 15% free prevents flash write slowdown on low-end eMMC storage.</string>
+
+    <string name="section_telemetry">Live Hardware Telemetry</string>
+    <string name="section_before_after">Before &amp; After Baseline</string>
+
+    <string name="cleaner_title">Storage Cleaner</string>
+    <string name="cleaner_subtitle">MediaStore first • SAF folders for APKs &amp; empty dirs</string>
+    <string name="cleaner_scan_action">Scan Storage</string>
+    <string name="cleaner_scanning">Scanning…</string>
+    <string name="cleaner_add_folder">Grant Folder (SAF)</string>
+    <string name="cleaner_perm_explain_title">Why Storage &amp; Folder Access Is Needed</string>
+    <string name="cleaner_perm_explain_body">LiteBoost scans MediaStore first without All-Files access. To inspect non-media Downloads, old APK installers, or empty folders, pick a folder via Android\'s system folder picker (SAF). Nothing is ever auto-deleted.</string>
+    <string name="cleaner_perm_denied_title">Media Storage Access Denied</string>
+    <string name="cleaner_perm_denied_body">Shared media access was denied or restricted. You can grant a specific folder (like Downloads) using Android\'s system picker, or open App Settings to enable storage access.</string>
+
+    <string name="apps_title">App Manager</string>
+    <string name="apps_subtitle">Real app sizes &amp; last-used activity • System uninstall &amp; App Info</string>
+    <string name="apps_usage_explain_title">Usage Access Explained</string>
+    <string name="apps_usage_explain_body">Android requires Usage Access to read when apps were last opened and to query full App + Data + Cache sizes via StorageStatsManager. All checks run offline on-device. If you decline, LiteBoost still lists apps sorted by APK size.</string>
+    <string name="apps_usage_grant">Grant Usage Access</string>
+    <string name="apps_usage_continue_limited">Continue Without Access</string>
+    <string name="apps_honesty_note">Non-root apps cannot silently uninstall apps or clear another app\'s cache. LiteBoost opens Android\'s official Uninstall or App Info screen for your confirmation.</string>
+
+    <string name="bg_title">Background-App Helper</string>
+    <string name="bg_subtitle">7-day usage frequency &amp; background manifest traits</string>
+    <string name="bg_what_android_allows_title">What Android Allows</string>
+    <string name="bg_what_android_allows_body">Third-party apps cannot read per-app battery drain or force-stop other apps without root. LiteBoost measures real 7-day foreground launch frequency via UsageStatsManager.queryEvents and inspects declared services/receivers via PackageManager, then guides you to official system battery settings.</string>
+    <string name="bg_usage_explain_body">Android requires Usage Access to count how often apps move to the foreground over the last 7 days via UsageStatsManager.queryEvents. If declined, LiteBoost still highlights apps that declare background services or receivers and provides direct battery settings shortcuts.</string>
+
+    <!-- Tools Hub -->
+    <string name="tools_title">Tools &amp; Guides</string>
+    <string name="tools_subtitle">Guided system adjustments and optional advanced shell actions</string>
+    <string name="tools_wizard_card_title">Guided Settings Wizard</string>
+    <string name="tools_wizard_card_desc">4-step checklist to review animation scales, Data Saver, live wallpapers, and lighter app editions.</string>
+    <string name="tools_shizuku_card_title">Shizuku Mode (Advanced)</string>
+    <string name="tools_shizuku_card_desc">Off by default. Optional shell-level actions via Shizuku with strict package denylist and undo recovery.</string>
+
+    <!-- Module 5: Performance Tips Wizard (strictly honest, zero speed-gain promises) -->
+    <string name="wizard_title">Guided Settings Wizard</string>
+    <string name="wizard_honesty_note">Standard apps cannot change system settings for you or promise specific gains. Each step opens the real Android setting and checks if it changed when you return.</string>
+    <string name="wizard_step_counter">Step %1$d of %2$d</string>
+    <string name="wizard_status_changed">Changed</string>
+    <string name="wizard_status_already_set">Already at recommended setting</string>
+    <string name="wizard_status_not_changed">Not changed yet</string>
+    <string name="wizard_status_skipped">Skipped</string>
+    <string name="wizard_btn_previous">Previous</string>
+    <string name="wizard_btn_skip">Skip</string>
+    <string name="wizard_btn_next">Next</string>
+    <string name="wizard_btn_reset">Reset Progress</string>
+
+    <string name="wizard_step1_title">Lower Animation Scales</string>
+    <string name="wizard_step1_desc">Window, transition, and animator scales control how long UI transitions take. Setting them to 0.5x or Off shortens transition wait time on low-RAM hardware.</string>
+    <string name="wizard_step1_dev_off_title">Developer Options Are Off</string>
+    <string name="wizard_step1_dev_off_steps">1. Open About Phone below.\n2. Tap Build number 7 times until Developer options unlock.\n3. Return here and tap Open Developer Options.</string>
+    <string name="wizard_step1_open_about">Open About Phone</string>
+    <string name="wizard_step1_open_dev">Open Developer Options</string>
+    <string name="wizard_step1_recommend">Recommended: 0.5x or Off (0x) for all three scales</string>
+
+    <string name="wizard_step2_title">Enable Data Saver</string>
+    <string name="wizard_step2_desc">Data Saver restricts background network transfers on metered connections so unused apps wake the radio and CPU less often.</string>
+    <string name="wizard_step2_open">Open Data Saver Settings</string>
+    <string name="wizard_step2_status_enabled">Data Saver is Enabled</string>
+    <string name="wizard_step2_status_whitelisted">Data Saver Enabled (this app unrestricted)</string>
+    <string name="wizard_step2_status_disabled">Data Saver is Off</string>
+    <string name="wizard_step2_status_unknown">Status unavailable on this network configuration</string>
+
+    <string name="wizard_step3_title">Switch Off Live Wallpaper</string>
+    <string name="wizard_step3_desc">Animated live wallpapers hold an active rendering service in memory. A static image wallpaper avoids that extra RAM and GPU work.</string>
+    <string name="wizard_step3_live_detected">Live wallpaper active: %1$s</string>
+    <string name="wizard_step3_static_detected">Static wallpaper active (no live wallpaper service running)</string>
+    <string name="wizard_step3_open">Open Wallpaper Picker</string>
+
+    <string name="wizard_step4_title">Consider Lite App Editions</string>
+    <string name="wizard_step4_desc">Official Lite editions typically use less storage and memory than full versions. Below are matches for apps currently installed on this device.</string>
+    <string name="wizard_step4_none_installed">None of the tracked heavy apps were found on this device.</string>
+    <string name="wizard_step4_install_lite">Get %1$s</string>
+    <string name="wizard_step4_lite_installed">%1$s is installed</string>
+
+    <!-- Module 6: Shizuku Advanced Mode -->
+    <string name="shizuku_title">Shizuku Mode</string>
+    <string name="shizuku_badge_advanced">ADVANCED • OFF BY DEFAULT</string>
+    <string name="shizuku_toggle_label">Enable Advanced Shizuku Controls</string>
+    <string name="shizuku_toggle_desc">LiteBoost works completely without Shizuku. Enable this only if you understand ADB/shell-level risks.</string>
+    <string name="shizuku_oem_warning">Warning: Disabling preinstalled system packages via pm disable-user can break device features or cause boot loops on some OEM ROMs. Critical system packages are hard-blocked, and disabled apps are saved to your Undo List.</string>
+    <string name="shizuku_state_not_installed_title">Shizuku Is Not Installed</string>
+    <string name="shizuku_state_not_installed_guide">1. Install Shizuku from Play Store or its official GitHub releases.\n2. Start Shizuku via Wireless Debugging (Android 11+) or ADB from a computer.\n3. Return here and tap Refresh Status.</string>
+    <string name="shizuku_state_not_running_title">Shizuku Installed, Service Not Running</string>
+    <string name="shizuku_state_not_running_guide">1. Open the Shizuku app.\n2. Start the Shizuku service using Wireless Debugging or USB ADB.\n3. Return here and tap Refresh Status.</string>
+    <string name="shizuku_state_no_perm_title">Shizuku Running — Permission Needed</string>
+    <string name="shizuku_state_no_perm_guide">Shizuku is active, but LiteBoost does not have permission yet. Tap Grant Permission and approve the Shizuku prompt.</string>
+    <string name="shizuku_state_ready_title">Shizuku Ready (UserService)</string>
+    <string name="shizuku_state_ready_guide">Commands run via Shizuku\'s official UserService AIDL interface. Critical system packages remain strictly blocked.</string>
+    <string name="shizuku_btn_refresh">Refresh Status</string>
+    <string name="shizuku_btn_grant">Grant Permission</string>
+    <string name="shizuku_btn_open_shizuku">Open Shizuku</string>
+    <string name="shizuku_btn_get_shizuku">Get Shizuku</string>
+    <string name="shizuku_anim_section">Animation Scales (Settings.Global)</string>
+    <string name="shizuku_anim_desc">Shell permission allows updating window, transition, and animator scales directly without opening Developer Options.</string>
+    <string name="shizuku_undo_section">Undo List (Disabled via LiteBoost)</string>
+    <string name="shizuku_undo_empty">No packages have been disabled through LiteBoost.</string>
+    <string name="shizuku_undo_reenable_all">Re-enable All (%1$d)</string>
+    <string name="shizuku_apps_section">Single-App Shell Controls</string>
+    <string name="shizuku_apps_desc">Select one app at a time. Protected system, launcher, keyboard, telephony, and GMS packages cannot be disabled.</string>
+    <string name="shizuku_telemetry_section">Real Device Baseline (Before / After)</string>
+    <string name="shizuku_log_section">Action History Log</string>
+    <string name="shizuku_log_empty">No Shizuku actions executed yet.</string>
+    <string name="shizuku_confirm_disable_title">Confirm Disable Package</string>
+    <string name="shizuku_confirm_reenable_all_title">Re-enable All Packages?</string>
+
+    <!-- Tools Hub cards for Modules 7 & 8 -->
+    <string name="tools_maintenance_card_title">Scheduled Maintenance</string>
+    <string name="tools_maintenance_card_desc">Optional weekly WorkManager check (battery-not-low &amp; idle constraints). Notifies only when storage or stale-app thresholds are crossed.</string>
+    <string name="tools_focus_card_title">Focus &amp; Game Checklist</string>
+    <string name="tools_focus_card_desc">Guided 5-step checklist: Do Not Disturb, recent app review, animation scale check, battery status, and game launcher.</string>
+
+    <!-- Module 7: Scheduled Maintenance -->
+    <string name="maintenance_title">Scheduled Maintenance</string>
+    <string name="maintenance_subtitle">WorkManager weekly check • No foreground service or exact alarms</string>
+    <string name="maintenance_toggle_label">Weekly Maintenance Check</string>
+    <string name="maintenance_toggle_desc">Off by default. Runs weekly via WorkManager when battery is not low and the device is idle. Never sends \"all good\" spam.</string>
+    <string name="maintenance_charging_label">Require Device Charging</string>
+    <string name="maintenance_charging_desc">Optional constraint. Leave off to let WorkManager run while idle without a charger.</string>
+    <string name="maintenance_day_section">Preferred Day of Week</string>
+    <string name="maintenance_run_now">Run Check Now</string>
+    <string name="maintenance_last_run_title">Last Check Result</string>
+    <string name="maintenance_last_run_never">No maintenance check has run yet.</string>
+    <string name="maintenance_notif_explain_title">Notification Permission Needed</string>
+    <string name="maintenance_notif_explain_body">LiteBoost only posts a quiet, low-importance notification when a real threshold is crossed (such as internal storage below 15% free or multiple unused apps). Allow notifications so weekly alerts can appear.</string>
+    <string name="maintenance_notif_denied_notice">Notification permission was denied, so Scheduled Maintenance remains off. You can allow notifications in App Settings if you want weekly threshold alerts.</string>
+    <string name="maintenance_open_notif_settings">Open Notification Settings</string>
+    <string name="maintenance_channel_name">Maintenance Alerts</string>
+    <string name="maintenance_channel_desc">Quiet alerts shown only when storage headroom or unused-app thresholds are crossed.</string>
+
+    <!-- Module 8: Focus Mode (strictly honest guided checklist) -->
+    <string name="focus_title">Focus Mode Checklist</string>
+    <string name="focus_subtitle">Guided pre-game checklist • Non-root Android controls</string>
+    <string name="focus_honesty_note">LiteBoost cannot close other apps or clear system RAM. This is a guided checklist using official Android settings and real device telemetry.</string>
+    <string name="focus_ram_refill_note">Measured directly via ActivityManager and battery thermistor. Note: Android keeps cached apps in memory and may refill RAM immediately after launching a game.</string>
+    <string name="focus_step1_title">1. Turn on Do Not Disturb</string>
+    <string name="focus_step1_desc">Silence incoming interruptions while playing. When you end Focus Mode, LiteBoost restores your previous DND filter.</string>
+    <string name="focus_dnd_explain_title">Do Not Disturb Access</string>
+    <string name="focus_dnd_explain_body">Android requires Notification Policy Access so LiteBoost can read your current interruption filter, switch to Priority-only DND during your session, and restore your original filter afterward.</string>
+    <string name="focus_dnd_grant_btn">Grant DND Access</string>
+    <string name="focus_dnd_toggle_on">Turn On DND</string>
+    <string name="focus_dnd_toggle_off">Restore Previous Filter</string>
+    <string name="focus_step2_title">2. Review &amp; Close Heavy Apps</string>
+    <string name="focus_step2_desc">Non-root apps cannot force-stop other apps. Tap an app below to open its Android App Info screen and tap Force Stop yourself.</string>
+    <string name="focus_step2_no_usage">Usage Access is not granted, so recent foreground order is unavailable. You can still grant Usage Access or review installed apps below.</string>
+    <string name="focus_step2_mark_done">Mark Step Reviewed</string>
+    <string name="focus_step3_title">3. Lower Animation Scales</string>
+    <string name="focus_step3_desc">Shorter window, transition, and animator scales reduce UI transition delays. Use the Guided Settings Wizard to check or adjust them.</string>
+    <string name="focus_step3_open_wizard">Open Settings Wizard</string>
+    <string name="focus_step4_title">4. Plug In or Check Battery</string>
+    <string name="focus_step4_desc">Check live battery level and temperature before starting a long session. High heat can cause thermal throttling.</string>
+    <string name="focus_step4_mark_done">Battery Checked</string>
+    <string name="focus_step5_title">5. Open Your Game</string>
+    <string name="focus_step5_desc">Select any installed launchable app or game below and launch it directly.</string>
+    <string name="focus_pick_game">Choose App / Game</string>
+    <string name="focus_launch_game">Launch Selected App</string>
+    <string name="focus_end_session">End Focus Mode</string>
+    <string name="focus_telemetry_title">Session Telemetry (Before &amp; After)</string>
 </resources>

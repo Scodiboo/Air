@@ -1,6 +1,6 @@
 {
-  "name": "AirGesture Control",
-  "description": "On-device AI hand gesture controller for hands-free Android navigation, touch actions, and volume control.",
+  "name": "LiteBoost",
+  "description": "Non-root Android optimizer for 1-3 GB RAM devices with real RAM, storage, battery telemetry, safe cleanup, and honest system tools.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
