@@ -114,7 +114,7 @@ dependencies {
   implementation(libs.shizuku.api)
   implementation(libs.shizuku.provider)
 
-  // CameraX (fixes: Unresolved reference 'camera')
+  // CameraX
   implementation("androidx.camera:camera-core:1.3.4")
   implementation("androidx.camera:camera-camera2:1.3.4")
   implementation("androidx.camera:camera-lifecycle:1.3.4")
@@ -122,6 +122,9 @@ dependencies {
 
   // MediaPipe hand tracking
   implementation("com.google.mediapipe:tasks-vision:0.10.14")
+
+  // LifecycleService (fixes: Unresolved reference 'LifecycleService')
+  implementation("androidx.lifecycle:lifecycle-service:2.8.7")
 
   testImplementation(libs.androidx.compose.ui.test.junit4)
   testImplementation(libs.androidx.core)
