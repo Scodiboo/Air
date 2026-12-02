@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notification -->
+    <string name="notif_channel_name">Hand tracking</string>
+    <string name="notif_channel_desc">Shows while hand tracking is running</string>
+    <string name="notif_title_active">Hand tracking is on</string>
+    <string name="notif_title_paused">Hand tracking is paused</string>
+    <string name="notif_title_interrupted">Hand tracking interrupted</string>
+    <string name="notif_text_active">Point and pinch to control your phone</string>
+    <string name="notif_text_paused">Tap Resume to continue</string>
+    <string name="notif_text_interrupted">The camera is in use by another app</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <!-- Buttons -->
+    <string name="btn_start_tracking">Start tracking</string>
+    <string name="btn_stop_tracking">Stop tracking</string>
+    <string name="btn_pause_tracking">Pause</string>
+    <string name="btn_resume_tracking">Resume</string>
+    <string name="btn_open_accessibility">Open accessibility settings</string>
+    <string name="btn_grant_camera">Allow camera</string>
+    <string name="btn_grant_notifications">Allow notifications</string>
+
+    <!-- Sections -->
+    <string name="section_camera_preview">Camera preview</string>
+    <string name="section_tracking_status">Tracking status</string>
+    <string name="section_selected_finger">Pointer finger</string>
+    <string name="section_permissions">Permissions</string>
+    <string name="section_gesture_settings">Gesture settings</string>
+    <string name="section_pointer_calibration">Pointer calibration</string>
+    <string name="section_volume_settings">Volume settings</string>
+    <string name="section_performance_settings">Performance</string>
+    <string name="section_limitations">Limitations</string>
+
+    <!-- Permission explanations -->
+    <string name="perm_accessibility_why">Needed so the app can tap, swipe and scroll for you.</string>
+    <string name="perm_camera_why">Needed to see your hand. Video never leaves your phone.</string>
+    <string name="perm_notification_why">Needed to show that tracking is running in the background.</string>
+</resources>
