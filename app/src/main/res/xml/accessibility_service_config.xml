@@ -5,6 +5,5 @@
     android:accessibilityFlags="flagDefault|flagRetrieveInteractiveWindows|flagReportViewIds"
     android:canPerformGestures="true"
     android:canRetrieveWindowContent="true"
-    android:description="@string/accessibility_service_description"
-    android:notificationTimeout="100"
-    android:settingsActivity="com.example.MainActivity" />
+    android:description="@string/air_a11y_description"
+    android:notificationTimeout="100" />
